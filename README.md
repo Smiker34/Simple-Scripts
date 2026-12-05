@@ -14,6 +14,7 @@ Shuffles files in a folder, also renaming them from 1 to n.
 ## Reorganize Image
 
 A specialized script that collects raw-mask pairs from a folder structure like this:
+```
 ...
 ├── author1
 │   ├── raw
@@ -25,4 +26,5 @@ A specialized script that collects raw-mask pairs from a folder structure like t
 │   ├── raw
 │   └── mask
 └── ...
+```
 into a single folder.
